@@ -50,7 +50,7 @@ else
 //QUESTION 7
 
 // The object contains an int, not a long.
-// You cannot directly unbox to a different value type.
+// we cannot directly unbox to a different value type.
 
 object o = 10;
 long v = (long)(int)o;
@@ -66,8 +66,8 @@ Console.WriteLine(v);
 
 // Safe fix (print -1 if not possible):
 
-long y = o is long l ? l : -1;
-Console.WriteLine(y);
+long y = o is long l ? l : -1;   //  don't sure
+Console.WriteLine(y); 
 //================================================
 
 
@@ -92,8 +92,8 @@ Console.WriteLine(name?.Length);
 //QUESTION 11
 
 // What’s wrong:
-// This looks “safe” but hides bugs.
-// You might silently convert invalid/missing input to 0.
+// This looks safe but hides bugs.
+// we can silently convert invalid/missing input to 0.
 
 // solution:
 
@@ -143,6 +143,7 @@ Console.WriteLine(s?.Length ?? 0);
 
 Console.WriteLine(user?.ToUpper() ?? "Guest");
 //==================================================
+
 
 
 
